@@ -1,0 +1,82 @@
+{
+ "nilo_0": {
+  "width_m": 2.9,
+  "ground": 0.761
+ },
+ "nilo_1": {
+  "width_m": 2.9,
+  "ground": 0.761
+ },
+ "nilo_2": {
+  "width_m": 2.9,
+  "ground": 0.761
+ },
+ "nilo_retrato": {
+  "width_m": 3.1,
+  "ground": 0.7597
+ },
+ "brasa_0": {
+  "width_m": 2.9,
+  "ground": 0.761
+ },
+ "brasa_1": {
+  "width_m": 2.9,
+  "ground": 0.761
+ },
+ "brasa_2": {
+  "width_m": 2.9,
+  "ground": 0.761
+ },
+ "brasa_retrato": {
+  "width_m": 3.1,
+  "ground": 0.7597
+ },
+ "bruma_0": {
+  "width_m": 2.9,
+  "ground": 0.761
+ },
+ "bruma_1": {
+  "width_m": 2.9,
+  "ground": 0.761
+ },
+ "bruma_2": {
+  "width_m": 2.9,
+  "ground": 0.761
+ },
+ "bruma_retrato": {
+  "width_m": 3.1,
+  "ground": 0.7597
+ },
+ "tundra_0": {
+  "width_m": 2.9,
+  "ground": 0.761
+ },
+ "tundra_1": {
+  "width_m": 2.9,
+  "ground": 0.761
+ },
+ "tundra_2": {
+  "width_m": 2.9,
+  "ground": 0.761
+ },
+ "tundra_retrato": {
+  "width_m": 3.1,
+  "ground": 0.7597
+ },
+ "pino": {
+  "width_m": 3.6,
+  "ground": 0.8573
+ },
+ "roca": {
+  "width_m": 2.1,
+  "ground": 0.7332
+ },
+ "cristal": {
+  "width_m": 1.7,
+  "ground": 0.9714
+ },
+ "meta": {
+  "width_m": 14,
+  "ground": 0.9091
+ }
+}

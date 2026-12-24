@@ -1,0 +1,31 @@
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: trineo
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-trineo_local}
+      POSTGRES_DB: trineo
+    volumes:
+      - db-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U trineo -d trineo"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+    # Sin "ports": solo el backend necesita llegar a la base de datos.
+
+  backend:
+    build: ./backend
+    environment:
+      DATABASE_URL: postgres://trineo:${POSTGRES_PASSWORD:-trineo_local}@db:5432/trineo
+      PORT: "8080"
+    ports:
+      # Solo este equipo por defecto. Para un móvil físico: API_BIND=0.0.0.0
+      - "${API_BIND:-127.0.0.1}:${API_PORT:-8090}:8080"
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  db-data:

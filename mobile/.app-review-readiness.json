@@ -1,0 +1,19 @@
+{
+  "build": "0.1.0 (1)",
+  "checked_on": "2026-12-23",
+  "enforce": false,
+  "checks": {
+    "demo_account": "n/a",
+    "live_backend": "todo",
+    "review_notes": "todo",
+    "screenshots_match_build": "todo",
+    "account_deletion_device_test": "n/a",
+    "privacy_labels_match_runtime": "todo",
+    "iap_reachable_by_reviewer": "n/a"
+  },
+  "notes": {
+    "demo_account": "La app no tiene cuentas ni inicio de sesión.",
+    "account_deletion_device_test": "La app no tiene cuentas que eliminar.",
+    "iap_reachable_by_reviewer": "La app no vende nada."
+  }
+}
